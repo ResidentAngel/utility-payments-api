@@ -1,0 +1,11 @@
+# Local Python and IDE files
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+
+# Local data and secrets
+*.db
+*.db-*
+.env
+.env.*
